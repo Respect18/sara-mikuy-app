@@ -1,4 +1,4 @@
-const CACHE = "sara-mikuy-v8";
+const CACHE = "sara-mikuy-v9";
 const SHELL = ["./", "./index.html", "./bundle.js", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png", "./icon-180.png", "./fonts/funnel-display.woff2", "./fonts/funnel-sans.woff2"];
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));
